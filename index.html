@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Horizon Rush — Open-world racing for Windows &amp; macOS</title>
+<meta name="description" content="Race through Azure Coast and Alpine Ridge in Horizon Rush. Explore 12 cars, browse in-game screenshots and download the free Windows or macOS playtest.">
+<meta name="theme-color" content="#090b0e">
+<meta property="og:title" content="Horizon Rush — Race together">
+<meta property="og:description" content="12 cars. Two open worlds. Up to 8 players. Download the free playtest for Windows and macOS.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preload" href="assets/coast.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<script defer src="game.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+<symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="get" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><circle cx="5" cy="12" r="3"/><path d="m7.6 10.5 7.7-4m-7.7 7 7.7 4"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.65"/></symbol>
+<symbol id="win" viewBox="0 0 24 24"><path d="M1 3.6 10 2.4v9.1H1zm10.3-1.4L23 .6v10.9H11.3zM1 12.7h9v9L1 20.5zm10.3 0H23v10.7l-11.7-1.6z"/></symbol>
+<symbol id="apple" viewBox="0 0 24 24"><path d="M17.2.45a5.8 5.8 0 0 1-1.36 4.07 4.9 4.9 0 0 1-3.83 1.82 5.47 5.47 0 0 1 1.4-3.93A6 6 0 0 1 17.2.45ZM21.4 8.35a5.18 5.18 0 0 0-2.56 4.52 5.26 5.26 0 0 0 3.19 4.81 12.17 12.17 0 0 1-1.65 3.35c-1.05 1.5-2.12 2.9-3.83 2.86-1.6-.04-2.19-1.01-4.04-1.01s-2.52.98-4.01 1.04c-1.65.06-2.88-1.59-3.93-3.09C2.53 17.8.92 12.26 3.09 8.55a6.07 6.07 0 0 1 5.11-3.1c1.6-.04 3.1 1.07 4.06 1.07.94 0 2.79-1.34 4.7-1.15a5.73 5.73 0 0 1 4.44 2.98Z"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</svg>
+<header id="header">
+ <a href="#overview" class="logo" aria-label="Horizon Rush home"><img src="assets/hr.svg" alt="HR"></a>
+ <nav id="nav" aria-label="Main"><a class="active" href="#overview">Overview</a><a href="#garage">Garage</a><a href="#gallery">Gallery</a><a href="#multiplayer">Multiplayer</a><a href="#download">Download</a></nav>
+ <div class="actions"><button class="share" aria-label="Share the game"><svg><use href="#share"/></svg> Share</button><button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button></div>
+</header>
+<main>
+ <section id="overview" aria-labelledby="title">
+  <div class="scenes">
+   <img class="current" src="assets/coast.webp" alt="Orange supercar on a sunlit coastal highway" fetchpriority="high">
+   <img src="assets/summit.webp" alt="Silver sports car above a glacial lake" fetchpriority="low">
+   <img src="assets/night.webp" alt="Red muscle car racing on a rain-soaked boulevard" fetchpriority="low">
+  </div>
+  <div class="intro">
+   <div class="eyebrow">Open-world racing</div>
+   <h1 id="title"><img src="assets/wordmark.svg" alt="Horizon Rush" width="652" height="214"></h1>
+   <p>12 cars. Two open worlds. Up to 8 players.</p>
+   <div class="downloads">
+    <a class="platform windows" href="https://github.com/ratul1918/horizon-rush-downloads/releases/download/v0.2.1/Horizon-Rush-0.2.1-Windows-x64-Setup.exe"><svg><use href="#win"/></svg><span><small>Download for</small>Windows</span><svg><use href="#get"/></svg></a>
+    <a class="platform mac" href="https://github.com/ratul1918/horizon-rush-downloads/releases/download/v0.2.1/Horizon-Rush-0.2.1-macOS-Universal.dmg"><svg><use href="#apple"/></svg><span><small>Download for</small>macOS</span><svg><use href="#get"/></svg></a>
+   </div>
+   <div class="version">Free playtest <i></i> Version 0.2.1</div>
+  </div>
+  <div class="strip">
+    <div class="player">
+      <button class="circle prev" aria-label="Previous poster"><svg><use href="#arr"/></svg></button>
+      <button class="circle next" aria-label="Next poster"><svg><use href="#arr"/></svg></button>
+      <div class="count"><b>01</b><div class="track"></div>03</div>
+    </div>
+    <div class="location"><svg><use href="#pin"/></svg><span aria-live="polite">Azure Coast</span></div>
+    <div class="previews" aria-label="Choose poster">
+      <button aria-label="Azure Coast" aria-pressed="true"><img src="assets/coast-sm.webp" alt=""></button>
+      <button aria-label="Alpine Ridge" aria-pressed="false"><img src="assets/summit-sm.webp" alt=""></button>
+      <button aria-label="Coast at night" aria-pressed="false"><img src="assets/night-sm.webp" alt=""></button>
+    </div>
+  </div>
+ </section>
+ <section id="garage" class="block">
+  <div class="garage-stage"><img src="assets/car01.webp" loading="lazy" alt="Inferno GT in the showroom" id="displayCar"></div>
+  <div class="garage-info">
+    <div class="eyebrow">The garage <span id="number">01 / 12</span></div>
+    <div aria-live="polite">
+     <h2 id="carName">Inferno GT</h2>
+     <div class="classification">Supercar</div>
+     <dl id="specs"><div><dt>Drive</dt><dd>AWD</dd></div><div><dt>Torque</dt><dd>675 Nm</dd></div><div><dt>Weight</dt><dd>1,450 kg</dd></div></dl>
+    </div>
+    <div class="player"><button class="circle prev" aria-label="Previous car"><svg><use href="#arr"/></svg></button><button class="circle next" aria-label="Next car"><svg><use href="#arr"/></svg></button></div>
+  </div>
+  <div class="fleet" aria-label="Choose car"></div>
+ </section>
+ <section id="gallery" class="block">
+  <div class="section-head">
+    <h2>Gallery</h2>
+    <div class="filters"><button aria-pressed="true">Screenshots</button><button aria-pressed="false">Posters</button></div>
+  </div>
+  <div class="tiles"></div>
+ </section>
+ <section id="multiplayer" class="block">
+  <div class="eyebrow">Online multiplayer</div>
+  <h2>Race your <em>friends</em></h2>
+  <ol>
+   <li><b>Create a private room</b><p>Open Online and sign in with your own game account. The host chooses an event, a region and Private, then selects Create and connect.</p></li>
+   <li><b>Send the room code</b><p>Copy the eight-character code from the lobby. Your friends enter it under Online and select Join.</p></li>
+   <li><b>Line up on the grid</b><p>Choose your cars and select Ready. Once everyone is in, the host selects Start and stays connected for the race.</p></li>
+  </ol>
+  <button class="share invite"><svg><use href="#share"/></svg> Share the game</button>
+ </section>
+ <section id="download" class="block">
+  <div class="eyebrow">Free playtest <span>v0.2.1</span></div>
+  <h2>Download <em>Horizon Rush</em></h2>
+  <div class="install">
+   <a href="https://github.com/ratul1918/horizon-rush-downloads/releases/download/v0.2.1/Horizon-Rush-0.2.1-Windows-x64-Setup.exe"><svg><use href="#win"/></svg><div><b>Windows</b><span>Windows 10 / 11 · x64</span></div><strong>EXE · 1.50 GB</strong><svg><use href="#get"/></svg></a>
+   <a href="https://github.com/ratul1918/horizon-rush-downloads/releases/download/v0.2.1/Horizon-Rush-0.2.1-macOS-Universal.dmg"><svg><use href="#apple"/></svg><div><b>macOS</b><span>macOS 12+ · Apple silicon &amp; Intel</span></div><strong>DMG · 1.54 GB</strong><svg><use href="#get"/></svg></a>
+  </div>
+  <div class="help">
+   <details><summary>How do I install the game?</summary><p>On Windows, run Setup and launch Horizon Rush from the Start menu. On Mac, open the disk image and drag Horizon Rush into Applications. Eject the disk image and launch the installed copy.</p><p>The Windows installer is unsigned and the Mac app is not notarized. Your device may show a warning. Use the official release and check the <a href="https://github.com/ratul1918/horizon-rush-downloads/releases/download/v0.2.1/SHA256SUMS.txt">SHA-256 checksums</a>.</p></details>
+   <details><summary>Can I play offline?</summary><p>Yes. Choose Quick race to face AI opponents or Play to explore on your own. Online rooms require separate game accounts and matching versions. The first sign-in may take several minutes. Online progress may reset during this temporary playtest.</p></details>
+   <details><summary>What are the driving controls?</summary><p>Use WASD or the arrow keys to drive, Space for the handbrake and Left Shift for boost. Press C to change cameras, R to reset, M for the map and Esc to pause. Gamepads are supported.</p></details>
+  </div>
+ </section>
+</main>
+<footer><a href="#overview" class="logo" aria-label="Back to top"><img src="assets/hr.svg" alt="HR"></a><span>Horizon Rush</span><a href="credits.txt">Credits</a><a href="https://github.com/ratul1918/horizon-rush-downloads/releases/tag/v0.2.1">Release notes ↗</a></footer>
+<dialog aria-label="Media viewer">
+ <div class="viewer">
+  <button class="circle close" aria-label="Close viewer"><svg><use href="#close"/></svg></button>
+  <img id="full" alt="">
+  <div class="viewbar"><div aria-live="polite"><small></small><b></b></div><button class="circle prev" aria-label="Previous image"><svg><use href="#arr"/></svg></button><button class="circle next" aria-label="Next image"><svg><use href="#arr"/></svg></button></div>
+ </div>
+</dialog>
+<div role="status" class="toast"></div>
+</body>
+</html>
